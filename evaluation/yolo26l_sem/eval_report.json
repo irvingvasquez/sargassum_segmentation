@@ -1,0 +1,174 @@
+{
+  "split": "test",
+  "folder": "/home/irving/projects/sargazo_dpt_large/predictions/yolo26l-sem",
+  "manifest": "/home/irving/projects/sargazo_dpt_large/dataset_manifest_v28_for_segmentation.json",
+  "n_images": 314,
+  "mask_name": "out_{id}.png",
+  "classes_found": [
+    "background",
+    "sand",
+    "vegetation",
+    "sky",
+    "person",
+    "sea",
+    "sargassum"
+  ],
+  "classes_missing": [],
+  "per_class": [
+    {
+      "id": 0,
+      "name": "background",
+      "n_images": 314,
+      "n_with_gt": 299,
+      "global": {
+        "iou": 0.44796101791634657,
+        "f1": 0.5331894699931546,
+        "precision": 0.5913630785858862,
+        "recall": 0.5474646570249541,
+        "accuracy": 0.9755403423769531
+      },
+      "with_gt": {
+        "iou": 0.4436781258385712,
+        "f1": 0.533182252768731,
+        "precision": 0.5942742698192919,
+        "recall": 0.5481735863071424,
+        "accuracy": 0.9743828113687019
+      }
+    },
+    {
+      "id": 16,
+      "name": "sand",
+      "n_images": 314,
+      "n_with_gt": 275,
+      "global": {
+        "iou": 0.7331694315294394,
+        "f1": 0.797719603372155,
+        "precision": 0.8509656510237155,
+        "recall": 0.7845360197061849,
+        "accuracy": 0.9618039304654065
+      },
+      "with_gt": {
+        "iou": 0.7535098236372507,
+        "f1": 0.8272143834867512,
+        "precision": 0.8880116888052608,
+        "recall": 0.8121611279554256,
+        "accuracy": 0.9589865730782723
+      }
+    },
+    {
+      "id": 21,
+      "name": "vegetation",
+      "n_images": 314,
+      "n_with_gt": 181,
+      "global": {
+        "iou": 0.8031087675020468,
+        "f1": 0.8532489347439758,
+        "precision": 0.8714803207259115,
+        "recall": 0.8569579426832838,
+        "accuracy": 0.9882968171013156
+      },
+      "with_gt": {
+        "iou": 0.719205265169297,
+        "f1": 0.8061887597215933,
+        "precision": 0.8378166889941228,
+        "recall": 0.8126231712848125,
+        "accuracy": 0.9798930960465091
+      }
+    },
+    {
+      "id": 23,
+      "name": "sky",
+      "n_images": 314,
+      "n_with_gt": 304,
+      "global": {
+        "iou": 0.9647824910856668,
+        "f1": 0.9769568441046396,
+        "precision": 0.9847580584868105,
+        "recall": 0.9737613622724842,
+        "accuracy": 0.9900076200424877
+      },
+      "with_gt": {
+        "iou": 0.9669134940819059,
+        "f1": 0.9794883192396606,
+        "precision": 0.9875461525159818,
+        "recall": 0.9761877228735528,
+        "accuracy": 0.9901081556805692
+      }
+    },
+    {
+      "id": 24,
+      "name": "person",
+      "n_images": 314,
+      "n_with_gt": 175,
+      "global": {
+        "iou": 0.6289730250968008,
+        "f1": 0.6923285248819147,
+        "precision": 0.7416315712192467,
+        "recall": 0.6906270054651804,
+        "accuracy": 0.9981117219253299
+      },
+      "with_gt": {
+        "iou": 0.4828430278879739,
+        "f1": 0.5965208960738353,
+        "precision": 0.6849846477876769,
+        "recall": 0.5934678840918095,
+        "accuracy": 0.9967075228561868
+      }
+    },
+    {
+      "id": 30,
+      "name": "sea",
+      "n_images": 314,
+      "n_with_gt": 310,
+      "global": {
+        "iou": 0.8596222933534127,
+        "f1": 0.9104367158391024,
+        "precision": 0.907399923525052,
+        "recall": 0.9314671304637296,
+        "accuracy": 0.969328783786473
+      },
+      "with_gt": {
+        "iou": 0.8674883874611988,
+        "f1": 0.9189584799144457,
+        "precision": 0.9158825031834399,
+        "recall": 0.9402602547277777,
+        "accuracy": 0.9690547779586052
+      }
+    },
+    {
+      "id": 101,
+      "name": "sargassum",
+      "n_images": 314,
+      "n_with_gt": 179,
+      "global": {
+        "iou": 0.5584897618284348,
+        "f1": 0.6186932189046205,
+        "precision": 0.7074466613557557,
+        "recall": 0.6108092251831524,
+        "accuracy": 0.9826736804743118
+      },
+      "with_gt": {
+        "iou": 0.493663604548204,
+        "f1": 0.5992719035533567,
+        "precision": 0.7549622998084206,
+        "recall": 0.5854418810475411,
+        "accuracy": 0.9715140475266745
+      }
+    }
+  ],
+  "global_macro": {
+    "iou": 0.7137295411874497,
+    "f1": 0.7689390445485088,
+    "precision": 0.8078636092746255,
+    "recall": 0.770803334685567,
+    "accuracy": 0.980823270881754
+  },
+  "per_class_macro": {
+    "iou": 0.6753288183749145,
+    "f1": 0.7515464278226248,
+    "precision": 0.8090683215591706,
+    "recall": 0.7526165183268659,
+    "accuracy": 0.9772352835022169
+  },
+  "notes": "both-empty images score 1.0; binary F1 equals Dice; global means are unweighted over classes"
+}
