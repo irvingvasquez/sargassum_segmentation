@@ -1,0 +1,2767 @@
+{
+  "models": [
+    "dpt_large",
+    "fpn",
+    "pan",
+    "yolo26l_sem"
+  ],
+  "keep": 30,
+  "n_compared": 314,
+  "score": "disagree_fraction: pixels painted by some models and not by others, divided by image size",
+  "selected": [
+    {
+      "id": "j0150",
+      "disagree_fraction": 0.2765813078703704,
+      "disagree_pixels": 191173,
+      "union_pixels": 195483,
+      "intersection_pixels": 4310,
+      "disagree_of_union": 0.9779520469810674
+    },
+    {
+      "id": "j0331",
+      "disagree_fraction": 0.26253038194444445,
+      "disagree_pixels": 181461,
+      "union_pixels": 248441,
+      "intersection_pixels": 66980,
+      "disagree_of_union": 0.7303987667091986
+    },
+    {
+      "id": "s0230",
+      "disagree_fraction": 0.2536545138888889,
+      "disagree_pixels": 175326,
+      "union_pixels": 177178,
+      "intersection_pixels": 1852,
+      "disagree_of_union": 0.9895472349840274
+    },
+    {
+      "id": "r248",
+      "disagree_fraction": 0.18160300925925926,
+      "disagree_pixels": 282429,
+      "union_pixels": 679737,
+      "intersection_pixels": 397308,
+      "disagree_of_union": 0.4154974644605193
+    },
+    {
+      "id": "s1014",
+      "disagree_fraction": 0.14916666666666667,
+      "disagree_pixels": 77328,
+      "union_pixels": 117393,
+      "intersection_pixels": 40065,
+      "disagree_of_union": 0.6587104852929903
+    },
+    {
+      "id": "r126",
+      "disagree_fraction": 0.13656895661157026,
+      "disagree_pixels": 105759,
+      "union_pixels": 423350,
+      "intersection_pixels": 317591,
+      "disagree_of_union": 0.24981457422936104
+    },
+    {
+      "id": "r478",
+      "disagree_fraction": 0.12853876749674478,
+      "disagree_pixels": 303261,
+      "union_pixels": 985428,
+      "intersection_pixels": 682167,
+      "disagree_of_union": 0.30774546694431254
+    },
+    {
+      "id": "r584",
+      "disagree_fraction": 0.1172256304229935,
+      "disagree_pixels": 221352,
+      "union_pixels": 291973,
+      "intersection_pixels": 70621,
+      "disagree_of_union": 0.7581248951101643
+    },
+    {
+      "id": "i0194",
+      "disagree_fraction": 0.11666029622551362,
+      "disagree_pixels": 24417,
+      "union_pixels": 33253,
+      "intersection_pixels": 8836,
+      "disagree_of_union": 0.7342796138694253
+    },
+    {
+      "id": "r481",
+      "disagree_fraction": 0.11322358731717226,
+      "disagree_pixels": 214027,
+      "union_pixels": 868733,
+      "intersection_pixels": 654706,
+      "disagree_of_union": 0.24636683537980023
+    },
+    {
+      "id": "r087",
+      "disagree_fraction": 0.09870114872963566,
+      "disagree_pixels": 141883,
+      "union_pixels": 529095,
+      "intersection_pixels": 387212,
+      "disagree_of_union": 0.2681616722894754
+    },
+    {
+      "id": "r363",
+      "disagree_fraction": 0.09819960594177246,
+      "disagree_pixels": 411879,
+      "union_pixels": 1979031,
+      "intersection_pixels": 1567152,
+      "disagree_of_union": 0.20812155039511762
+    },
+    {
+      "id": "s0577",
+      "disagree_fraction": 0.09738570601851852,
+      "disagree_pixels": 67313,
+      "union_pixels": 295958,
+      "intersection_pixels": 228645,
+      "disagree_of_union": 0.22744105582548876
+    },
+    {
+      "id": "r319",
+      "disagree_fraction": 0.09445563211697723,
+      "disagree_pixels": 140151,
+      "union_pixels": 559202,
+      "intersection_pixels": 419051,
+      "disagree_of_union": 0.25062678602723165
+    },
+    {
+      "id": "r289",
+      "disagree_fraction": 0.08965945295553146,
+      "disagree_pixels": 169300,
+      "union_pixels": 329303,
+      "intersection_pixels": 160003,
+      "disagree_of_union": 0.5141161787168657
+    },
+    {
+      "id": "s0997",
+      "disagree_fraction": 0.08951568198395332,
+      "disagree_pixels": 61363,
+      "union_pixels": 474845,
+      "intersection_pixels": 413482,
+      "disagree_of_union": 0.1292274321094252
+    },
+    {
+      "id": "s0576",
+      "disagree_fraction": 0.08928530092592593,
+      "disagree_pixels": 61714,
+      "union_pixels": 235151,
+      "intersection_pixels": 173437,
+      "disagree_of_union": 0.2624441316430719
+    },
+    {
+      "id": "r464",
+      "disagree_fraction": 0.08737286176606565,
+      "disagree_pixels": 60476,
+      "union_pixels": 455827,
+      "intersection_pixels": 395351,
+      "disagree_of_union": 0.1326731413452911
+    },
+    {
+      "id": "s0654",
+      "disagree_fraction": 0.08152777777777778,
+      "disagree_pixels": 42264,
+      "union_pixels": 365311,
+      "intersection_pixels": 323047,
+      "disagree_of_union": 0.1156932038728645
+    },
+    {
+      "id": "s1001",
+      "disagree_fraction": 0.07984592013888889,
+      "disagree_pixels": 73586,
+      "union_pixels": 427028,
+      "intersection_pixels": 353442,
+      "disagree_of_union": 0.17232125293891734
+    },
+    {
+      "id": "s0562",
+      "disagree_fraction": 0.07606626157407408,
+      "disagree_pixels": 52577,
+      "union_pixels": 333213,
+      "intersection_pixels": 280636,
+      "disagree_of_union": 0.1577879614540849
+    },
+    {
+      "id": "k0585",
+      "disagree_fraction": 0.0751880787037037,
+      "disagree_pixels": 51970,
+      "union_pixels": 77607,
+      "intersection_pixels": 25637,
+      "disagree_of_union": 0.6696560877240455
+    },
+    {
+      "id": "k0909",
+      "disagree_fraction": 0.07397059059927984,
+      "disagree_pixels": 73625,
+      "union_pixels": 73625,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "r043",
+      "disagree_fraction": 0.07162026400405212,
+      "disagree_pixels": 25593,
+      "union_pixels": 42003,
+      "intersection_pixels": 16410,
+      "disagree_of_union": 0.6093136204556817
+    },
+    {
+      "id": "k0475",
+      "disagree_fraction": 0.07105613425925926,
+      "disagree_pixels": 49114,
+      "union_pixels": 49114,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "r008",
+      "disagree_fraction": 0.07056000344352617,
+      "disagree_pixels": 104912,
+      "union_pixels": 818797,
+      "intersection_pixels": 713885,
+      "disagree_of_union": 0.12812943867649734
+    },
+    {
+      "id": "j0122",
+      "disagree_fraction": 0.06407642364501953,
+      "disagree_pixels": 201567,
+      "union_pixels": 227042,
+      "intersection_pixels": 25475,
+      "disagree_of_union": 0.8877960905911682
+    },
+    {
+      "id": "j0394",
+      "disagree_fraction": 0.06218632237067489,
+      "disagree_pixels": 116174,
+      "union_pixels": 276476,
+      "intersection_pixels": 160302,
+      "disagree_of_union": 0.4201956046817807
+    },
+    {
+      "id": "s0366",
+      "disagree_fraction": 0.06078776041666667,
+      "disagree_pixels": 56022,
+      "union_pixels": 140729,
+      "intersection_pixels": 84707,
+      "disagree_of_union": 0.39808426123968765
+    },
+    {
+      "id": "r048",
+      "disagree_fraction": 0.060589192708333336,
+      "disagree_pixels": 18613,
+      "union_pixels": 52575,
+      "intersection_pixels": 33962,
+      "disagree_of_union": 0.3540275796481217
+    }
+  ],
+  "ranking": [
+    {
+      "id": "j0150",
+      "disagree_fraction": 0.2765813078703704,
+      "disagree_pixels": 191173,
+      "union_pixels": 195483,
+      "intersection_pixels": 4310,
+      "disagree_of_union": 0.9779520469810674
+    },
+    {
+      "id": "j0331",
+      "disagree_fraction": 0.26253038194444445,
+      "disagree_pixels": 181461,
+      "union_pixels": 248441,
+      "intersection_pixels": 66980,
+      "disagree_of_union": 0.7303987667091986
+    },
+    {
+      "id": "s0230",
+      "disagree_fraction": 0.2536545138888889,
+      "disagree_pixels": 175326,
+      "union_pixels": 177178,
+      "intersection_pixels": 1852,
+      "disagree_of_union": 0.9895472349840274
+    },
+    {
+      "id": "r248",
+      "disagree_fraction": 0.18160300925925926,
+      "disagree_pixels": 282429,
+      "union_pixels": 679737,
+      "intersection_pixels": 397308,
+      "disagree_of_union": 0.4154974644605193
+    },
+    {
+      "id": "s1014",
+      "disagree_fraction": 0.14916666666666667,
+      "disagree_pixels": 77328,
+      "union_pixels": 117393,
+      "intersection_pixels": 40065,
+      "disagree_of_union": 0.6587104852929903
+    },
+    {
+      "id": "r126",
+      "disagree_fraction": 0.13656895661157026,
+      "disagree_pixels": 105759,
+      "union_pixels": 423350,
+      "intersection_pixels": 317591,
+      "disagree_of_union": 0.24981457422936104
+    },
+    {
+      "id": "r478",
+      "disagree_fraction": 0.12853876749674478,
+      "disagree_pixels": 303261,
+      "union_pixels": 985428,
+      "intersection_pixels": 682167,
+      "disagree_of_union": 0.30774546694431254
+    },
+    {
+      "id": "r584",
+      "disagree_fraction": 0.1172256304229935,
+      "disagree_pixels": 221352,
+      "union_pixels": 291973,
+      "intersection_pixels": 70621,
+      "disagree_of_union": 0.7581248951101643
+    },
+    {
+      "id": "i0194",
+      "disagree_fraction": 0.11666029622551362,
+      "disagree_pixels": 24417,
+      "union_pixels": 33253,
+      "intersection_pixels": 8836,
+      "disagree_of_union": 0.7342796138694253
+    },
+    {
+      "id": "r481",
+      "disagree_fraction": 0.11322358731717226,
+      "disagree_pixels": 214027,
+      "union_pixels": 868733,
+      "intersection_pixels": 654706,
+      "disagree_of_union": 0.24636683537980023
+    },
+    {
+      "id": "r087",
+      "disagree_fraction": 0.09870114872963566,
+      "disagree_pixels": 141883,
+      "union_pixels": 529095,
+      "intersection_pixels": 387212,
+      "disagree_of_union": 0.2681616722894754
+    },
+    {
+      "id": "r363",
+      "disagree_fraction": 0.09819960594177246,
+      "disagree_pixels": 411879,
+      "union_pixels": 1979031,
+      "intersection_pixels": 1567152,
+      "disagree_of_union": 0.20812155039511762
+    },
+    {
+      "id": "s0577",
+      "disagree_fraction": 0.09738570601851852,
+      "disagree_pixels": 67313,
+      "union_pixels": 295958,
+      "intersection_pixels": 228645,
+      "disagree_of_union": 0.22744105582548876
+    },
+    {
+      "id": "r319",
+      "disagree_fraction": 0.09445563211697723,
+      "disagree_pixels": 140151,
+      "union_pixels": 559202,
+      "intersection_pixels": 419051,
+      "disagree_of_union": 0.25062678602723165
+    },
+    {
+      "id": "r289",
+      "disagree_fraction": 0.08965945295553146,
+      "disagree_pixels": 169300,
+      "union_pixels": 329303,
+      "intersection_pixels": 160003,
+      "disagree_of_union": 0.5141161787168657
+    },
+    {
+      "id": "s0997",
+      "disagree_fraction": 0.08951568198395332,
+      "disagree_pixels": 61363,
+      "union_pixels": 474845,
+      "intersection_pixels": 413482,
+      "disagree_of_union": 0.1292274321094252
+    },
+    {
+      "id": "s0576",
+      "disagree_fraction": 0.08928530092592593,
+      "disagree_pixels": 61714,
+      "union_pixels": 235151,
+      "intersection_pixels": 173437,
+      "disagree_of_union": 0.2624441316430719
+    },
+    {
+      "id": "r464",
+      "disagree_fraction": 0.08737286176606565,
+      "disagree_pixels": 60476,
+      "union_pixels": 455827,
+      "intersection_pixels": 395351,
+      "disagree_of_union": 0.1326731413452911
+    },
+    {
+      "id": "s0654",
+      "disagree_fraction": 0.08152777777777778,
+      "disagree_pixels": 42264,
+      "union_pixels": 365311,
+      "intersection_pixels": 323047,
+      "disagree_of_union": 0.1156932038728645
+    },
+    {
+      "id": "s1001",
+      "disagree_fraction": 0.07984592013888889,
+      "disagree_pixels": 73586,
+      "union_pixels": 427028,
+      "intersection_pixels": 353442,
+      "disagree_of_union": 0.17232125293891734
+    },
+    {
+      "id": "s0562",
+      "disagree_fraction": 0.07606626157407408,
+      "disagree_pixels": 52577,
+      "union_pixels": 333213,
+      "intersection_pixels": 280636,
+      "disagree_of_union": 0.1577879614540849
+    },
+    {
+      "id": "s0910",
+      "disagree_fraction": 0.07606626157407408,
+      "disagree_pixels": 52577,
+      "union_pixels": 333213,
+      "intersection_pixels": 280636,
+      "disagree_of_union": 0.1577879614540849
+    },
+    {
+      "id": "k0585",
+      "disagree_fraction": 0.0751880787037037,
+      "disagree_pixels": 51970,
+      "union_pixels": 77607,
+      "intersection_pixels": 25637,
+      "disagree_of_union": 0.6696560877240455
+    },
+    {
+      "id": "k0909",
+      "disagree_fraction": 0.07397059059927984,
+      "disagree_pixels": 73625,
+      "union_pixels": 73625,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "r043",
+      "disagree_fraction": 0.07162026400405212,
+      "disagree_pixels": 25593,
+      "union_pixels": 42003,
+      "intersection_pixels": 16410,
+      "disagree_of_union": 0.6093136204556817
+    },
+    {
+      "id": "k0475",
+      "disagree_fraction": 0.07105613425925926,
+      "disagree_pixels": 49114,
+      "union_pixels": 49114,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "r008",
+      "disagree_fraction": 0.07056000344352617,
+      "disagree_pixels": 104912,
+      "union_pixels": 818797,
+      "intersection_pixels": 713885,
+      "disagree_of_union": 0.12812943867649734
+    },
+    {
+      "id": "j0122",
+      "disagree_fraction": 0.06407642364501953,
+      "disagree_pixels": 201567,
+      "union_pixels": 227042,
+      "intersection_pixels": 25475,
+      "disagree_of_union": 0.8877960905911682
+    },
+    {
+      "id": "j0394",
+      "disagree_fraction": 0.06218632237067489,
+      "disagree_pixels": 116174,
+      "union_pixels": 276476,
+      "intersection_pixels": 160302,
+      "disagree_of_union": 0.4201956046817807
+    },
+    {
+      "id": "s0366",
+      "disagree_fraction": 0.06078776041666667,
+      "disagree_pixels": 56022,
+      "union_pixels": 140729,
+      "intersection_pixels": 84707,
+      "disagree_of_union": 0.39808426123968765
+    },
+    {
+      "id": "r048",
+      "disagree_fraction": 0.060589192708333336,
+      "disagree_pixels": 18613,
+      "union_pixels": 52575,
+      "intersection_pixels": 33962,
+      "disagree_of_union": 0.3540275796481217
+    },
+    {
+      "id": "s0567",
+      "disagree_fraction": 0.06045717592592593,
+      "disagree_pixels": 41788,
+      "union_pixels": 235932,
+      "intersection_pixels": 194144,
+      "disagree_of_union": 0.1771188308495668
+    },
+    {
+      "id": "r142",
+      "disagree_fraction": 0.05782667795817057,
+      "disagree_pixels": 181907,
+      "union_pixels": 794068,
+      "intersection_pixels": 612161,
+      "disagree_of_union": 0.22908239596608854
+    },
+    {
+      "id": "j0312",
+      "disagree_fraction": 0.05703559027777778,
+      "disagree_pixels": 39423,
+      "union_pixels": 48741,
+      "intersection_pixels": 9318,
+      "disagree_of_union": 0.8088262448452022
+    },
+    {
+      "id": "s0539",
+      "disagree_fraction": 0.05236689814814815,
+      "disagree_pixels": 36196,
+      "union_pixels": 135877,
+      "intersection_pixels": 99681,
+      "disagree_of_union": 0.2663879832495566
+    },
+    {
+      "id": "r143",
+      "disagree_fraction": 0.052207628885904946,
+      "disagree_pixels": 164231,
+      "union_pixels": 499205,
+      "intersection_pixels": 334974,
+      "disagree_of_union": 0.32898508628719664
+    },
+    {
+      "id": "j0301",
+      "disagree_fraction": 0.051791221826809015,
+      "disagree_pixels": 21830,
+      "union_pixels": 114133,
+      "intersection_pixels": 92303,
+      "disagree_of_union": 0.19126808197453848
+    },
+    {
+      "id": "r416",
+      "disagree_fraction": 0.05132293701171875,
+      "disagree_pixels": 121086,
+      "union_pixels": 374193,
+      "intersection_pixels": 253107,
+      "disagree_of_union": 0.3235923707819227
+    },
+    {
+      "id": "s0613",
+      "disagree_fraction": 0.05122819100091827,
+      "disagree_pixels": 17852,
+      "union_pixels": 17959,
+      "intersection_pixels": 107,
+      "disagree_of_union": 0.9940419845202962
+    },
+    {
+      "id": "r139",
+      "disagree_fraction": 0.04903494476512739,
+      "disagree_pixels": 126132,
+      "union_pixels": 397016,
+      "intersection_pixels": 270884,
+      "disagree_of_union": 0.31770004231567495
+    },
+    {
+      "id": "r144",
+      "disagree_fraction": 0.048557581018518516,
+      "disagree_pixels": 33563,
+      "union_pixels": 321094,
+      "intersection_pixels": 287531,
+      "disagree_of_union": 0.10452702323930065
+    },
+    {
+      "id": "s0919",
+      "disagree_fraction": 0.04810763888888889,
+      "disagree_pixels": 24939,
+      "union_pixels": 101848,
+      "intersection_pixels": 76909,
+      "disagree_of_union": 0.244864896708821
+    },
+    {
+      "id": "k0265",
+      "disagree_fraction": 0.045852141203703706,
+      "disagree_pixels": 31693,
+      "union_pixels": 94077,
+      "intersection_pixels": 62384,
+      "disagree_of_union": 0.3368836166119243
+    },
+    {
+      "id": "r503",
+      "disagree_fraction": 0.04370122630992196,
+      "disagree_pixels": 72912,
+      "union_pixels": 509849,
+      "intersection_pixels": 436937,
+      "disagree_of_union": 0.14300704718455856
+    },
+    {
+      "id": "s0559",
+      "disagree_fraction": 0.042371238425925925,
+      "disagree_pixels": 29287,
+      "union_pixels": 366741,
+      "intersection_pixels": 337454,
+      "disagree_of_union": 0.07985744708118263
+    },
+    {
+      "id": "k0070",
+      "disagree_fraction": 0.04215638528138528,
+      "disagree_pixels": 31162,
+      "union_pixels": 31162,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0361",
+      "disagree_fraction": 0.04145109953703704,
+      "disagree_pixels": 28651,
+      "union_pixels": 118637,
+      "intersection_pixels": 89986,
+      "disagree_of_union": 0.2415013865826007
+    },
+    {
+      "id": "s0339",
+      "disagree_fraction": 0.04126193576388889,
+      "disagree_pixels": 38027,
+      "union_pixels": 56440,
+      "intersection_pixels": 18413,
+      "disagree_of_union": 0.6737597448618001
+    },
+    {
+      "id": "r365",
+      "disagree_fraction": 0.04117767837749783,
+      "disagree_pixels": 97066,
+      "union_pixels": 460337,
+      "intersection_pixels": 363271,
+      "disagree_of_union": 0.2108585666587739
+    },
+    {
+      "id": "s0380",
+      "disagree_fraction": 0.04011863425925926,
+      "disagree_pixels": 27730,
+      "union_pixels": 51426,
+      "intersection_pixels": 23696,
+      "disagree_of_union": 0.5392214055147202
+    },
+    {
+      "id": "i0058",
+      "disagree_fraction": 0.04005424063116371,
+      "disagree_pixels": 8123,
+      "union_pixels": 15007,
+      "intersection_pixels": 6884,
+      "disagree_of_union": 0.5412807356566935
+    },
+    {
+      "id": "s0620",
+      "disagree_fraction": 0.03966435185185185,
+      "disagree_pixels": 27416,
+      "union_pixels": 94206,
+      "intersection_pixels": 66790,
+      "disagree_of_union": 0.29102180328216887
+    },
+    {
+      "id": "i0153",
+      "disagree_fraction": 0.03868337353512498,
+      "disagree_pixels": 9061,
+      "union_pixels": 65864,
+      "intersection_pixels": 56803,
+      "disagree_of_union": 0.13757135916433863
+    },
+    {
+      "id": "k0287",
+      "disagree_fraction": 0.03682772318522135,
+      "disagree_pixels": 115850,
+      "union_pixels": 157800,
+      "intersection_pixels": 41950,
+      "disagree_of_union": 0.7341571609632446
+    },
+    {
+      "id": "j0170",
+      "disagree_fraction": 0.03624565972222222,
+      "disagree_pixels": 25053,
+      "union_pixels": 27722,
+      "intersection_pixels": 2669,
+      "disagree_of_union": 0.9037226751316644
+    },
+    {
+      "id": "r034",
+      "disagree_fraction": 0.03587818287037037,
+      "disagree_pixels": 24799,
+      "union_pixels": 43843,
+      "intersection_pixels": 19044,
+      "disagree_of_union": 0.5656319138745067
+    },
+    {
+      "id": "s0194",
+      "disagree_fraction": 0.03570408950617284,
+      "disagree_pixels": 18509,
+      "union_pixels": 18509,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "r037",
+      "disagree_fraction": 0.035631510416666665,
+      "disagree_pixels": 10946,
+      "union_pixels": 26488,
+      "intersection_pixels": 15542,
+      "disagree_of_union": 0.4132437330111749
+    },
+    {
+      "id": "s0603",
+      "disagree_fraction": 0.03461300208659364,
+      "disagree_pixels": 21233,
+      "union_pixels": 43469,
+      "intersection_pixels": 22236,
+      "disagree_of_union": 0.48846304262807977
+    },
+    {
+      "id": "r475",
+      "disagree_fraction": 0.033388773600260414,
+      "disagree_pixels": 105032,
+      "union_pixels": 912151,
+      "intersection_pixels": 807119,
+      "disagree_of_union": 0.1151476016580588
+    },
+    {
+      "id": "r433",
+      "disagree_fraction": 0.033257484436035156,
+      "disagree_pixels": 104619,
+      "union_pixels": 131027,
+      "intersection_pixels": 26408,
+      "disagree_of_union": 0.7984537538064673
+    },
+    {
+      "id": "j0252",
+      "disagree_fraction": 0.03257185570987654,
+      "disagree_pixels": 67541,
+      "union_pixels": 170511,
+      "intersection_pixels": 102970,
+      "disagree_of_union": 0.39610934191928965
+    },
+    {
+      "id": "j0415",
+      "disagree_fraction": 0.03130787037037037,
+      "disagree_pixels": 16230,
+      "union_pixels": 282256,
+      "intersection_pixels": 266026,
+      "disagree_of_union": 0.05750099200725582
+    },
+    {
+      "id": "s0393",
+      "disagree_fraction": 0.03093315972222222,
+      "disagree_pixels": 21381,
+      "union_pixels": 72970,
+      "intersection_pixels": 51589,
+      "disagree_of_union": 0.29301082636700015
+    },
+    {
+      "id": "s0691",
+      "disagree_fraction": 0.030787037037037036,
+      "disagree_pixels": 21280,
+      "union_pixels": 22872,
+      "intersection_pixels": 1592,
+      "disagree_of_union": 0.9303952430919902
+    },
+    {
+      "id": "r499",
+      "disagree_fraction": 0.030675570170084637,
+      "disagree_pixels": 96497,
+      "union_pixels": 579826,
+      "intersection_pixels": 483329,
+      "disagree_of_union": 0.16642406515057967
+    },
+    {
+      "id": "j0351",
+      "disagree_fraction": 0.029593460648148148,
+      "disagree_pixels": 20455,
+      "union_pixels": 46040,
+      "intersection_pixels": 25585,
+      "disagree_of_union": 0.44428757602085145
+    },
+    {
+      "id": "s0556",
+      "disagree_fraction": 0.029503761574074073,
+      "disagree_pixels": 20393,
+      "union_pixels": 308437,
+      "intersection_pixels": 288044,
+      "disagree_of_union": 0.06611722977463794
+    },
+    {
+      "id": "i0036",
+      "disagree_fraction": 0.02843278463648834,
+      "disagree_pixels": 33164,
+      "union_pixels": 36504,
+      "intersection_pixels": 3340,
+      "disagree_of_union": 0.908503177733947
+    },
+    {
+      "id": "s0849",
+      "disagree_fraction": 0.02822265625,
+      "disagree_pixels": 26010,
+      "union_pixels": 202194,
+      "intersection_pixels": 176184,
+      "disagree_of_union": 0.12863883201281937
+    },
+    {
+      "id": "k0371",
+      "disagree_fraction": 0.02687875751503006,
+      "disagree_pixels": 12876,
+      "union_pixels": 18136,
+      "intersection_pixels": 5260,
+      "disagree_of_union": 0.7099691221879135
+    },
+    {
+      "id": "i0084",
+      "disagree_fraction": 0.02676105499267578,
+      "disagree_pixels": 84183,
+      "union_pixels": 118512,
+      "intersection_pixels": 34329,
+      "disagree_of_union": 0.7103331308221952
+    },
+    {
+      "id": "s0575",
+      "disagree_fraction": 0.02544994212962963,
+      "disagree_pixels": 17591,
+      "union_pixels": 155074,
+      "intersection_pixels": 137483,
+      "disagree_of_union": 0.1134361659594774
+    },
+    {
+      "id": "r279",
+      "disagree_fraction": 0.025386349036517583,
+      "disagree_pixels": 106344,
+      "union_pixels": 158981,
+      "intersection_pixels": 52637,
+      "disagree_of_union": 0.6689101213352538
+    },
+    {
+      "id": "k0779",
+      "disagree_fraction": 0.02532841435185185,
+      "disagree_pixels": 17507,
+      "union_pixels": 36068,
+      "intersection_pixels": 18561,
+      "disagree_of_union": 0.4853887102140401
+    },
+    {
+      "id": "k0920",
+      "disagree_fraction": 0.024502314814814814,
+      "disagree_pixels": 16936,
+      "union_pixels": 17996,
+      "intersection_pixels": 1060,
+      "disagree_of_union": 0.9410980217826184
+    },
+    {
+      "id": "k0040",
+      "disagree_fraction": 0.023887442129629628,
+      "disagree_pixels": 16511,
+      "union_pixels": 124934,
+      "intersection_pixels": 108423,
+      "disagree_of_union": 0.13215777930747435
+    },
+    {
+      "id": "r446",
+      "disagree_fraction": 0.023679576010835094,
+      "disagree_pixels": 45877,
+      "union_pixels": 185514,
+      "intersection_pixels": 139637,
+      "disagree_of_union": 0.24729669997951637
+    },
+    {
+      "id": "r001",
+      "disagree_fraction": 0.02349375,
+      "disagree_pixels": 45108,
+      "union_pixels": 1374805,
+      "intersection_pixels": 1329697,
+      "disagree_of_union": 0.032810471303203
+    },
+    {
+      "id": "k0557",
+      "disagree_fraction": 0.023368055555555555,
+      "disagree_pixels": 16152,
+      "union_pixels": 19701,
+      "intersection_pixels": 3549,
+      "disagree_of_union": 0.8198568600578651
+    },
+    {
+      "id": "i0109",
+      "disagree_fraction": 0.023366126543209877,
+      "disagree_pixels": 12113,
+      "union_pixels": 21242,
+      "intersection_pixels": 9129,
+      "disagree_of_union": 0.5702382073251107
+    },
+    {
+      "id": "j0357",
+      "disagree_fraction": 0.023135127314814815,
+      "disagree_pixels": 15991,
+      "union_pixels": 37924,
+      "intersection_pixels": 21933,
+      "disagree_of_union": 0.42165910768906234
+    },
+    {
+      "id": "k0393",
+      "disagree_fraction": 0.02296440972222222,
+      "disagree_pixels": 15873,
+      "union_pixels": 93254,
+      "intersection_pixels": 77381,
+      "disagree_of_union": 0.17021253779998713
+    },
+    {
+      "id": "r553",
+      "disagree_fraction": 0.022553530092592592,
+      "disagree_pixels": 15589,
+      "union_pixels": 344326,
+      "intersection_pixels": 328737,
+      "disagree_of_union": 0.045273955495663994
+    },
+    {
+      "id": "s0977",
+      "disagree_fraction": 0.021993634259259258,
+      "disagree_pixels": 15202,
+      "union_pixels": 44569,
+      "intersection_pixels": 29367,
+      "disagree_of_union": 0.34108909780340596
+    },
+    {
+      "id": "r426",
+      "disagree_fraction": 0.021512586805555556,
+      "disagree_pixels": 19826,
+      "union_pixels": 560124,
+      "intersection_pixels": 540298,
+      "disagree_of_union": 0.03539573380180103
+    },
+    {
+      "id": "k0436",
+      "disagree_fraction": 0.0212133487654321,
+      "disagree_pixels": 10997,
+      "union_pixels": 12777,
+      "intersection_pixels": 1780,
+      "disagree_of_union": 0.8606871722626595
+    },
+    {
+      "id": "j0304",
+      "disagree_fraction": 0.021195023148148147,
+      "disagree_pixels": 14650,
+      "union_pixels": 37815,
+      "intersection_pixels": 23165,
+      "disagree_of_union": 0.38741240248578607
+    },
+    {
+      "id": "j0053",
+      "disagree_fraction": 0.020366668701171875,
+      "disagree_pixels": 64068,
+      "union_pixels": 66629,
+      "intersection_pixels": 2561,
+      "disagree_of_union": 0.9615632832550391
+    },
+    {
+      "id": "r002",
+      "disagree_fraction": 0.01998854166666667,
+      "disagree_pixels": 38378,
+      "union_pixels": 1157347,
+      "intersection_pixels": 1118969,
+      "disagree_of_union": 0.03316032270356255
+    },
+    {
+      "id": "s0283",
+      "disagree_fraction": 0.01965333333333333,
+      "disagree_pixels": 11055,
+      "union_pixels": 43803,
+      "intersection_pixels": 32748,
+      "disagree_of_union": 0.25237997397438533
+    },
+    {
+      "id": "k0344",
+      "disagree_fraction": 0.019275173611111113,
+      "disagree_pixels": 13323,
+      "union_pixels": 16254,
+      "intersection_pixels": 2931,
+      "disagree_of_union": 0.8196751568844592
+    },
+    {
+      "id": "r459",
+      "disagree_fraction": 0.0189971923828125,
+      "disagree_pixels": 59760,
+      "union_pixels": 248113,
+      "intersection_pixels": 188353,
+      "disagree_of_union": 0.24085799615497777
+    },
+    {
+      "id": "k0568",
+      "disagree_fraction": 0.018910590277777778,
+      "disagree_pixels": 13071,
+      "union_pixels": 26561,
+      "intersection_pixels": 13490,
+      "disagree_of_union": 0.4921124957644667
+    },
+    {
+      "id": "k0232",
+      "disagree_fraction": 0.018572486628249743,
+      "disagree_pixels": 56547,
+      "union_pixels": 56547,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "j0303",
+      "disagree_fraction": 0.01734375,
+      "disagree_pixels": 11988,
+      "union_pixels": 35660,
+      "intersection_pixels": 23672,
+      "disagree_of_union": 0.3361749859786876
+    },
+    {
+      "id": "s0256",
+      "disagree_fraction": 0.016747685185185185,
+      "disagree_pixels": 11576,
+      "union_pixels": 32919,
+      "intersection_pixels": 21343,
+      "disagree_of_union": 0.35165102220602085
+    },
+    {
+      "id": "s0282",
+      "disagree_fraction": 0.01668113425925926,
+      "disagree_pixels": 11530,
+      "union_pixels": 21340,
+      "intersection_pixels": 9810,
+      "disagree_of_union": 0.5402999062792877
+    },
+    {
+      "id": "s0458",
+      "disagree_fraction": 0.016439525462962963,
+      "disagree_pixels": 11363,
+      "union_pixels": 122860,
+      "intersection_pixels": 111497,
+      "disagree_of_union": 0.09248738401432526
+    },
+    {
+      "id": "k0309",
+      "disagree_fraction": 0.016202256944444444,
+      "disagree_pixels": 11199,
+      "union_pixels": 14762,
+      "intersection_pixels": 3563,
+      "disagree_of_union": 0.7586370410513481
+    },
+    {
+      "id": "k0722",
+      "disagree_fraction": 0.01564237806532118,
+      "disagree_pixels": 36905,
+      "union_pixels": 37544,
+      "intersection_pixels": 639,
+      "disagree_of_union": 0.9829799701683358
+    },
+    {
+      "id": "r266",
+      "disagree_fraction": 0.015261863425925925,
+      "disagree_pixels": 10549,
+      "union_pixels": 20813,
+      "intersection_pixels": 10264,
+      "disagree_of_union": 0.5068466823619853
+    },
+    {
+      "id": "s0552",
+      "disagree_fraction": 0.01519386574074074,
+      "disagree_pixels": 10502,
+      "union_pixels": 170410,
+      "intersection_pixels": 159908,
+      "disagree_of_union": 0.06162783874185787
+    },
+    {
+      "id": "j0179",
+      "disagree_fraction": 0.015111400462962964,
+      "disagree_pixels": 10445,
+      "union_pixels": 10570,
+      "intersection_pixels": 125,
+      "disagree_of_union": 0.9881740775780511
+    },
+    {
+      "id": "s0233",
+      "disagree_fraction": 0.014069733796296295,
+      "disagree_pixels": 9725,
+      "union_pixels": 32868,
+      "intersection_pixels": 23143,
+      "disagree_of_union": 0.2958804916636242
+    },
+    {
+      "id": "s0959",
+      "disagree_fraction": 0.01374809865275967,
+      "disagree_pixels": 10123,
+      "union_pixels": 19854,
+      "intersection_pixels": 9731,
+      "disagree_of_union": 0.5098720660824015
+    },
+    {
+      "id": "s0103",
+      "disagree_fraction": 0.013688075137522846,
+      "disagree_pixels": 7781,
+      "union_pixels": 7781,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0581",
+      "disagree_fraction": 0.012952835648148147,
+      "disagree_pixels": 8953,
+      "union_pixels": 12417,
+      "intersection_pixels": 3464,
+      "disagree_of_union": 0.7210276234195055
+    },
+    {
+      "id": "k0107",
+      "disagree_fraction": 0.012848957665855013,
+      "disagree_pixels": 19250,
+      "union_pixels": 29378,
+      "intersection_pixels": 10128,
+      "disagree_of_union": 0.6552522295595343
+    },
+    {
+      "id": "s0436",
+      "disagree_fraction": 0.01279296875,
+      "disagree_pixels": 11790,
+      "union_pixels": 11929,
+      "intersection_pixels": 139,
+      "disagree_of_union": 0.9883477240338671
+    },
+    {
+      "id": "i0107",
+      "disagree_fraction": 0.012512630886501737,
+      "disagree_pixels": 29521,
+      "union_pixels": 29521,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "i0064",
+      "disagree_fraction": 0.01248888888888889,
+      "disagree_pixels": 3372,
+      "union_pixels": 11294,
+      "intersection_pixels": 7922,
+      "disagree_of_union": 0.2985656100584381
+    },
+    {
+      "id": "i0040",
+      "disagree_fraction": 0.012438271604938272,
+      "disagree_pixels": 14508,
+      "union_pixels": 17860,
+      "intersection_pixels": 3352,
+      "disagree_of_union": 0.8123180291153416
+    },
+    {
+      "id": "j0221",
+      "disagree_fraction": 0.012213541666666666,
+      "disagree_pixels": 8442,
+      "union_pixels": 11225,
+      "intersection_pixels": 2783,
+      "disagree_of_union": 0.7520712694877506
+    },
+    {
+      "id": "k0738",
+      "disagree_fraction": 0.012133379888268157,
+      "disagree_pixels": 6255,
+      "union_pixels": 10403,
+      "intersection_pixels": 4148,
+      "disagree_of_union": 0.6012688647505527
+    },
+    {
+      "id": "s0344",
+      "disagree_fraction": 0.012050291054110205,
+      "disagree_pixels": 6850,
+      "union_pixels": 17710,
+      "intersection_pixels": 10860,
+      "disagree_of_union": 0.3867871259175607
+    },
+    {
+      "id": "r583",
+      "disagree_fraction": 0.011983506944444444,
+      "disagree_pixels": 8283,
+      "union_pixels": 10866,
+      "intersection_pixels": 2583,
+      "disagree_of_union": 0.7622860298177803
+    },
+    {
+      "id": "r020",
+      "disagree_fraction": 0.011910807291666667,
+      "disagree_pixels": 3659,
+      "union_pixels": 10830,
+      "intersection_pixels": 7171,
+      "disagree_of_union": 0.3378578024007387
+    },
+    {
+      "id": "s0609",
+      "disagree_fraction": 0.011827256944444444,
+      "disagree_pixels": 8175,
+      "union_pixels": 13347,
+      "intersection_pixels": 5172,
+      "disagree_of_union": 0.6124971903798606
+    },
+    {
+      "id": "k0824",
+      "disagree_fraction": 0.011639329488103822,
+      "disagree_pixels": 10332,
+      "union_pixels": 13149,
+      "intersection_pixels": 2817,
+      "disagree_of_union": 0.785763175906913
+    },
+    {
+      "id": "k0514",
+      "disagree_fraction": 0.011375868055555556,
+      "disagree_pixels": 10484,
+      "union_pixels": 11650,
+      "intersection_pixels": 1166,
+      "disagree_of_union": 0.8999141630901287
+    },
+    {
+      "id": "k0469",
+      "disagree_fraction": 0.011361400462962964,
+      "disagree_pixels": 7853,
+      "union_pixels": 7853,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0490",
+      "disagree_fraction": 0.011082175925925926,
+      "disagree_pixels": 5745,
+      "union_pixels": 5745,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0605",
+      "disagree_fraction": 0.010690586419753087,
+      "disagree_pixels": 5542,
+      "union_pixels": 8350,
+      "intersection_pixels": 2808,
+      "disagree_of_union": 0.6637125748502994
+    },
+    {
+      "id": "s0886",
+      "disagree_fraction": 0.010657187993680884,
+      "disagree_pixels": 3373,
+      "union_pixels": 3977,
+      "intersection_pixels": 604,
+      "disagree_of_union": 0.8481267286899673
+    },
+    {
+      "id": "s0367",
+      "disagree_fraction": 0.010563543599257885,
+      "disagree_pixels": 5466,
+      "union_pixels": 5675,
+      "intersection_pixels": 209,
+      "disagree_of_union": 0.9631718061674008
+    },
+    {
+      "id": "s0989",
+      "disagree_fraction": 0.010306421181172023,
+      "disagree_pixels": 8516,
+      "union_pixels": 8516,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "i0004",
+      "disagree_fraction": 0.010167181069958849,
+      "disagree_pixels": 11859,
+      "union_pixels": 11982,
+      "intersection_pixels": 123,
+      "disagree_of_union": 0.9897346019028542
+    },
+    {
+      "id": "k0310",
+      "disagree_fraction": 0.010109583536783854,
+      "disagree_pixels": 31802,
+      "union_pixels": 33775,
+      "intersection_pixels": 1973,
+      "disagree_of_union": 0.9415840118430792
+    },
+    {
+      "id": "r453",
+      "disagree_fraction": 0.009422382895084567,
+      "disagree_pixels": 18255,
+      "union_pixels": 70086,
+      "intersection_pixels": 51831,
+      "disagree_of_union": 0.26046571355192194
+    },
+    {
+      "id": "r299",
+      "disagree_fraction": 0.00932765472478308,
+      "disagree_pixels": 17613,
+      "union_pixels": 150105,
+      "intersection_pixels": 132492,
+      "disagree_of_union": 0.11733786349555311
+    },
+    {
+      "id": "r353",
+      "disagree_fraction": 0.009104728698730469,
+      "disagree_pixels": 28641,
+      "union_pixels": 68536,
+      "intersection_pixels": 39895,
+      "disagree_of_union": 0.4178971635344928
+    },
+    {
+      "id": "i0132",
+      "disagree_fraction": 0.008900394477317554,
+      "disagree_pixels": 1805,
+      "union_pixels": 3326,
+      "intersection_pixels": 1521,
+      "disagree_of_union": 0.5426939266386049
+    },
+    {
+      "id": "r077",
+      "disagree_fraction": 0.008802083333333334,
+      "disagree_pixels": 2704,
+      "union_pixels": 34798,
+      "intersection_pixels": 32094,
+      "disagree_of_union": 0.07770561526524512
+    },
+    {
+      "id": "k0963",
+      "disagree_fraction": 0.00879050925925926,
+      "disagree_pixels": 6076,
+      "union_pixels": 9315,
+      "intersection_pixels": 3239,
+      "disagree_of_union": 0.6522812667740204
+    },
+    {
+      "id": "j0276",
+      "disagree_fraction": 0.008568672839506172,
+      "disagree_pixels": 4442,
+      "union_pixels": 5144,
+      "intersection_pixels": 702,
+      "disagree_of_union": 0.8635303265940902
+    },
+    {
+      "id": "s0955",
+      "disagree_fraction": 0.008553602430555555,
+      "disagree_pixels": 7883,
+      "union_pixels": 386689,
+      "intersection_pixels": 378806,
+      "disagree_of_union": 0.02038589150454241
+    },
+    {
+      "id": "k0821",
+      "disagree_fraction": 0.00837673611111111,
+      "disagree_pixels": 5790,
+      "union_pixels": 5790,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0858",
+      "disagree_fraction": 0.008356481481481482,
+      "disagree_pixels": 5776,
+      "union_pixels": 6758,
+      "intersection_pixels": 982,
+      "disagree_of_union": 0.8546907369044096
+    },
+    {
+      "id": "j0236",
+      "disagree_fraction": 0.008304398148148148,
+      "disagree_pixels": 5740,
+      "union_pixels": 27281,
+      "intersection_pixels": 21541,
+      "disagree_of_union": 0.2104028444705106
+    },
+    {
+      "id": "r423",
+      "disagree_fraction": 0.008244832356770834,
+      "disagree_pixels": 25936,
+      "union_pixels": 42657,
+      "intersection_pixels": 16721,
+      "disagree_of_union": 0.6080127528893264
+    },
+    {
+      "id": "r339",
+      "disagree_fraction": 0.00818194031084656,
+      "disagree_pixels": 15835,
+      "union_pixels": 22381,
+      "intersection_pixels": 6546,
+      "disagree_of_union": 0.7075197712345292
+    },
+    {
+      "id": "s0268",
+      "disagree_fraction": 0.00808641975308642,
+      "disagree_pixels": 4192,
+      "union_pixels": 4279,
+      "intersection_pixels": 87,
+      "disagree_of_union": 0.9796681467632624
+    },
+    {
+      "id": "r182",
+      "disagree_fraction": 0.00799831460101175,
+      "disagree_pixels": 25095,
+      "union_pixels": 25778,
+      "intersection_pixels": 683,
+      "disagree_of_union": 0.9735045387539762
+    },
+    {
+      "id": "s0606",
+      "disagree_fraction": 0.007996238425925926,
+      "disagree_pixels": 5527,
+      "union_pixels": 12711,
+      "intersection_pixels": 7184,
+      "disagree_of_union": 0.43482023444260876
+    },
+    {
+      "id": "s0813",
+      "disagree_fraction": 0.007746310763888889,
+      "disagree_pixels": 7139,
+      "union_pixels": 7139,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0331",
+      "disagree_fraction": 0.00726752177163969,
+      "disagree_pixels": 21150,
+      "union_pixels": 21150,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "i0082",
+      "disagree_fraction": 0.006970370370370371,
+      "disagree_pixels": 1882,
+      "union_pixels": 2522,
+      "intersection_pixels": 640,
+      "disagree_of_union": 0.746233148295004
+    },
+    {
+      "id": "k0772",
+      "disagree_fraction": 0.00690880721220527,
+      "disagree_pixels": 4782,
+      "union_pixels": 4782,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0229",
+      "disagree_fraction": 0.006322645784081954,
+      "disagree_pixels": 3081,
+      "union_pixels": 3081,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0079",
+      "disagree_fraction": 0.006318359375,
+      "disagree_pixels": 5823,
+      "union_pixels": 29789,
+      "intersection_pixels": 23966,
+      "disagree_of_union": 0.1954748397059317
+    },
+    {
+      "id": "s0051",
+      "disagree_fraction": 0.00602114898989899,
+      "disagree_pixels": 3815,
+      "union_pixels": 3859,
+      "intersection_pixels": 44,
+      "disagree_of_union": 0.9885980824047681
+    },
+    {
+      "id": "k0412",
+      "disagree_fraction": 0.005740740740740741,
+      "disagree_pixels": 3968,
+      "union_pixels": 7623,
+      "intersection_pixels": 3655,
+      "disagree_of_union": 0.5205299750754296
+    },
+    {
+      "id": "j0143",
+      "disagree_fraction": 0.005635127314814815,
+      "disagree_pixels": 3895,
+      "union_pixels": 4257,
+      "intersection_pixels": 362,
+      "disagree_of_union": 0.914963589382194
+    },
+    {
+      "id": "j0031",
+      "disagree_fraction": 0.005117669284538364,
+      "disagree_pixels": 1517,
+      "union_pixels": 1630,
+      "intersection_pixels": 113,
+      "disagree_of_union": 0.9306748466257668
+    },
+    {
+      "id": "s0211",
+      "disagree_fraction": 0.004998553240740741,
+      "disagree_pixels": 3455,
+      "union_pixels": 12201,
+      "intersection_pixels": 8746,
+      "disagree_of_union": 0.28317351036800265
+    },
+    {
+      "id": "s0643",
+      "disagree_fraction": 0.004989872685185185,
+      "disagree_pixels": 3449,
+      "union_pixels": 3449,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0613",
+      "disagree_fraction": 0.004713541666666667,
+      "disagree_pixels": 3258,
+      "union_pixels": 3340,
+      "intersection_pixels": 82,
+      "disagree_of_union": 0.9754491017964072
+    },
+    {
+      "id": "k0264",
+      "disagree_fraction": 0.0046211852527402,
+      "disagree_pixels": 2189,
+      "union_pixels": 2665,
+      "intersection_pixels": 476,
+      "disagree_of_union": 0.8213883677298311
+    },
+    {
+      "id": "k0926",
+      "disagree_fraction": 0.004600863326848249,
+      "disagree_pixels": 9081,
+      "union_pixels": 9081,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0607",
+      "disagree_fraction": 0.004534143518518519,
+      "disagree_pixels": 3134,
+      "union_pixels": 4323,
+      "intersection_pixels": 1189,
+      "disagree_of_union": 0.7249595188526486
+    },
+    {
+      "id": "s0520",
+      "disagree_fraction": 0.004307002314814815,
+      "disagree_pixels": 2977,
+      "union_pixels": 2977,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "r061",
+      "disagree_fraction": 0.0042346643518518514,
+      "disagree_pixels": 2927,
+      "union_pixels": 2927,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0100",
+      "disagree_fraction": 0.004169921875,
+      "disagree_pixels": 1281,
+      "union_pixels": 1281,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0335",
+      "disagree_fraction": 0.003978587962962963,
+      "disagree_pixels": 8250,
+      "union_pixels": 8250,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0278",
+      "disagree_fraction": 0.003926028481012658,
+      "disagree_pixels": 2382,
+      "union_pixels": 2382,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0612",
+      "disagree_fraction": 0.003821582512315271,
+      "disagree_pixels": 2979,
+      "union_pixels": 3127,
+      "intersection_pixels": 148,
+      "disagree_of_union": 0.9526702910137512
+    },
+    {
+      "id": "s0064",
+      "disagree_fraction": 0.0037239583333333335,
+      "disagree_pixels": 1144,
+      "union_pixels": 1144,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "r314",
+      "disagree_fraction": 0.0033942364824717766,
+      "disagree_pixels": 1371,
+      "union_pixels": 1371,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0837",
+      "disagree_fraction": 0.0032069253389154706,
+      "disagree_pixels": 8236,
+      "union_pixels": 8270,
+      "intersection_pixels": 34,
+      "disagree_of_union": 0.9958887545344619
+    },
+    {
+      "id": "k0352",
+      "disagree_fraction": 0.003142361111111111,
+      "disagree_pixels": 2172,
+      "union_pixels": 2533,
+      "intersection_pixels": 361,
+      "disagree_of_union": 0.85748124753257
+    },
+    {
+      "id": "s0758",
+      "disagree_fraction": 0.003003472222222222,
+      "disagree_pixels": 2768,
+      "union_pixels": 12022,
+      "intersection_pixels": 9254,
+      "disagree_of_union": 0.2302445516552986
+    },
+    {
+      "id": "s0352",
+      "disagree_fraction": 0.0029915364583333335,
+      "disagree_pixels": 2757,
+      "union_pixels": 3226,
+      "intersection_pixels": 469,
+      "disagree_of_union": 0.8546187228766274
+    },
+    {
+      "id": "s0454",
+      "disagree_fraction": 0.002976466049382716,
+      "disagree_pixels": 1543,
+      "union_pixels": 1543,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "j0016",
+      "disagree_fraction": 0.002808252970377604,
+      "disagree_pixels": 8834,
+      "union_pixels": 8834,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "i0073",
+      "disagree_fraction": 0.0027942631058358062,
+      "disagree_pixels": 565,
+      "union_pixels": 1039,
+      "intersection_pixels": 474,
+      "disagree_of_union": 0.5437921077959577
+    },
+    {
+      "id": "i0143",
+      "disagree_fraction": 0.0026666666666666666,
+      "disagree_pixels": 720,
+      "union_pixels": 873,
+      "intersection_pixels": 153,
+      "disagree_of_union": 0.8247422680412371
+    },
+    {
+      "id": "k0600",
+      "disagree_fraction": 0.0024258826504722194,
+      "disagree_pixels": 7386,
+      "union_pixels": 13973,
+      "intersection_pixels": 6587,
+      "disagree_of_union": 0.528590853789451
+    },
+    {
+      "id": "k0212",
+      "disagree_fraction": 0.002368927001953125,
+      "disagree_pixels": 5589,
+      "union_pixels": 7589,
+      "intersection_pixels": 2000,
+      "disagree_of_union": 0.7364606667545132
+    },
+    {
+      "id": "j0064",
+      "disagree_fraction": 0.002322048611111111,
+      "disagree_pixels": 1605,
+      "union_pixels": 1605,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0072",
+      "disagree_fraction": 0.002287326388888889,
+      "disagree_pixels": 1581,
+      "union_pixels": 1626,
+      "intersection_pixels": 45,
+      "disagree_of_union": 0.9723247232472325
+    },
+    {
+      "id": "j0271",
+      "disagree_fraction": 0.002265625,
+      "disagree_pixels": 1566,
+      "union_pixels": 1566,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "j0405",
+      "disagree_fraction": 0.0019483024691358025,
+      "disagree_pixels": 1010,
+      "union_pixels": 1221,
+      "intersection_pixels": 211,
+      "disagree_of_union": 0.8271908271908271
+    },
+    {
+      "id": "k0106",
+      "disagree_fraction": 0.0017647569444444444,
+      "disagree_pixels": 2033,
+      "union_pixels": 2033,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0715",
+      "disagree_fraction": 0.0015870949074074075,
+      "disagree_pixels": 1097,
+      "union_pixels": 1097,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0153",
+      "disagree_fraction": 0.0015744357638888889,
+      "disagree_pixels": 1451,
+      "union_pixels": 2614,
+      "intersection_pixels": 1163,
+      "disagree_of_union": 0.555087987758225
+    },
+    {
+      "id": "k0759",
+      "disagree_fraction": 0.0015353732638888889,
+      "disagree_pixels": 1415,
+      "union_pixels": 1415,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0313",
+      "disagree_fraction": 0.00138671875,
+      "disagree_pixels": 426,
+      "union_pixels": 426,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "i0069",
+      "disagree_fraction": 0.0013481481481481482,
+      "disagree_pixels": 364,
+      "union_pixels": 364,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0470",
+      "disagree_fraction": 0.0011197916666666667,
+      "disagree_pixels": 344,
+      "union_pixels": 344,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "j0228",
+      "disagree_fraction": 0.0010286458333333332,
+      "disagree_pixels": 711,
+      "union_pixels": 1161,
+      "intersection_pixels": 450,
+      "disagree_of_union": 0.6124031007751938
+    },
+    {
+      "id": "i0198",
+      "disagree_fraction": 0.0009833333333333332,
+      "disagree_pixels": 354,
+      "union_pixels": 615,
+      "intersection_pixels": 261,
+      "disagree_of_union": 0.5756097560975609
+    },
+    {
+      "id": "s0622",
+      "disagree_fraction": 0.0008865017361111111,
+      "disagree_pixels": 817,
+      "union_pixels": 817,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0799",
+      "disagree_fraction": 0.0008514656508264463,
+      "disagree_pixels": 422,
+      "union_pixels": 422,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0308",
+      "disagree_fraction": 0.0008387586805555556,
+      "disagree_pixels": 773,
+      "union_pixels": 773,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0222",
+      "disagree_fraction": 0.0008235677083333334,
+      "disagree_pixels": 253,
+      "union_pixels": 253,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "r125",
+      "disagree_fraction": 0.0007335069444444444,
+      "disagree_pixels": 507,
+      "union_pixels": 507,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0383",
+      "disagree_fraction": 0.0007204861111111111,
+      "disagree_pixels": 498,
+      "union_pixels": 498,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0925",
+      "disagree_fraction": 0.0006651475694444444,
+      "disagree_pixels": 613,
+      "union_pixels": 613,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "r580",
+      "disagree_fraction": 0.0006632149901380671,
+      "disagree_pixels": 538,
+      "union_pixels": 538,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0010",
+      "disagree_fraction": 0.000615791896869245,
+      "disagree_pixels": 428,
+      "union_pixels": 578,
+      "intersection_pixels": 150,
+      "disagree_of_union": 0.740484429065744
+    },
+    {
+      "id": "k0761",
+      "disagree_fraction": 0.0006134259259259259,
+      "disagree_pixels": 318,
+      "union_pixels": 476,
+      "intersection_pixels": 158,
+      "disagree_of_union": 0.6680672268907563
+    },
+    {
+      "id": "s0236",
+      "disagree_fraction": 0.0005740017361111111,
+      "disagree_pixels": 529,
+      "union_pixels": 529,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0760",
+      "disagree_fraction": 0.0005013020833333333,
+      "disagree_pixels": 462,
+      "union_pixels": 462,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0888",
+      "disagree_fraction": 0.0004918981481481481,
+      "disagree_pixels": 255,
+      "union_pixels": 255,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0643",
+      "disagree_fraction": 0.0004908243815104166,
+      "disagree_pixels": 1544,
+      "union_pixels": 1544,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0265",
+      "disagree_fraction": 0.0004752604166666667,
+      "disagree_pixels": 146,
+      "union_pixels": 146,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "i0007",
+      "disagree_fraction": 0.00047239368998628256,
+      "disagree_pixels": 551,
+      "union_pixels": 560,
+      "intersection_pixels": 9,
+      "disagree_of_union": 0.9839285714285714
+    },
+    {
+      "id": "k0631",
+      "disagree_fraction": 0.0004296875,
+      "disagree_pixels": 297,
+      "union_pixels": 297,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0513",
+      "disagree_fraction": 0.00042100694444444444,
+      "disagree_pixels": 485,
+      "union_pixels": 485,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "j0288",
+      "disagree_fraction": 0.000345775462962963,
+      "disagree_pixels": 239,
+      "union_pixels": 239,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0630",
+      "disagree_fraction": 0.0003298611111111111,
+      "disagree_pixels": 228,
+      "union_pixels": 228,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0623",
+      "disagree_fraction": 0.0003007253011067708,
+      "disagree_pixels": 946,
+      "union_pixels": 946,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0534",
+      "disagree_fraction": 0.0002850115740740741,
+      "disagree_pixels": 197,
+      "union_pixels": 197,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0597",
+      "disagree_fraction": 0.00021556712962962963,
+      "disagree_pixels": 149,
+      "union_pixels": 149,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "j0063",
+      "disagree_fraction": 0.0002155303955078125,
+      "disagree_pixels": 678,
+      "union_pixels": 678,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0231",
+      "disagree_fraction": 0.0002146183224235686,
+      "disagree_pixels": 122,
+      "union_pixels": 122,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "r537",
+      "disagree_fraction": 0.00016591947960618847,
+      "disagree_pixels": 151,
+      "union_pixels": 151,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0579",
+      "disagree_fraction": 0.00012297453703703702,
+      "disagree_pixels": 85,
+      "union_pixels": 85,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0349",
+      "disagree_fraction": 0.00012152777777777777,
+      "disagree_pixels": 84,
+      "union_pixels": 84,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "i0096",
+      "disagree_fraction": 0.00011766975308641975,
+      "disagree_pixels": 61,
+      "union_pixels": 61,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0874",
+      "disagree_fraction": 9.693287037037037e-05,
+      "disagree_pixels": 67,
+      "union_pixels": 67,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0785",
+      "disagree_fraction": 8.487654320987654e-05,
+      "disagree_pixels": 44,
+      "union_pixels": 44,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0158",
+      "disagree_fraction": 5.8492024739583336e-05,
+      "disagree_pixels": 184,
+      "union_pixels": 184,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "j0197",
+      "disagree_fraction": 5.6426891744352065e-05,
+      "disagree_pixels": 43,
+      "union_pixels": 43,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0762",
+      "disagree_fraction": 3.7977430555555556e-05,
+      "disagree_pixels": 35,
+      "union_pixels": 35,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0401",
+      "disagree_fraction": 3.255208333333333e-05,
+      "disagree_pixels": 10,
+      "union_pixels": 10,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "i0182",
+      "disagree_fraction": 2.34375e-05,
+      "disagree_pixels": 27,
+      "union_pixels": 27,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0133",
+      "disagree_fraction": 1.4940897623697916e-05,
+      "disagree_pixels": 47,
+      "union_pixels": 47,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0497",
+      "disagree_fraction": 1.4467592592592593e-05,
+      "disagree_pixels": 10,
+      "union_pixels": 10,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0695",
+      "disagree_fraction": 1.4467592592592593e-05,
+      "disagree_pixels": 10,
+      "union_pixels": 10,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0086",
+      "disagree_fraction": 1.4387661141804789e-05,
+      "disagree_pixels": 10,
+      "union_pixels": 10,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0755",
+      "disagree_fraction": 1.220703125e-05,
+      "disagree_pixels": 15,
+      "union_pixels": 15,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "k0601",
+      "disagree_fraction": 8.900960286458334e-06,
+      "disagree_pixels": 28,
+      "union_pixels": 28,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "s0953",
+      "disagree_fraction": 6.510416666666667e-06,
+      "disagree_pixels": 2,
+      "union_pixels": 2,
+      "intersection_pixels": 0,
+      "disagree_of_union": 1.0
+    },
+    {
+      "id": "i0051",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "i0053",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "i0177",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "j0022",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "j0077",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "j0118",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "j0173",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "j0208",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "j0231",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0044",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0074",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0076",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0085",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0090",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0097",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0101",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0102",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0127",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0134",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0140",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0162",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0173",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0174",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0195",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0217",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0312",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0363",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0366",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0440",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0445",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0452",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0454",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0468",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0470",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0535",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0611",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0633",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0664",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0680",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0767",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0786",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0812",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0814",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0817",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0835",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0855",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0871",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0885",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0891",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0912",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0949",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0986",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0997",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "k0998",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "r108",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "r551",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0065",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0114",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0179",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0199",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0297",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0329",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0336",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0350",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0427",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0534",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0537",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0599",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0624",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0712",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0713",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0723",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0737",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0788",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0835",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0866",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0894",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0940",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    },
+    {
+      "id": "s0956",
+      "disagree_fraction": 0.0,
+      "disagree_pixels": 0,
+      "union_pixels": 0,
+      "intersection_pixels": 0,
+      "disagree_of_union": 0.0
+    }
+  ]
+}
